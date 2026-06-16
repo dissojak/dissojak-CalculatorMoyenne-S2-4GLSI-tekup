@@ -406,7 +406,7 @@ export default function HomePage() {
             !result.examOnlyCodes.has(code) && !!result.grades[code]!.ca;
         }
       });
-      setGrades((cur) => ({ ...cur, ...result.grades }));
+      setGrades((cur) => ({ ...cur, ...(result.grades as GradeMap) }));
       setShowCA(nextShowCA);
       if (result.s1Average) setS1Avg(result.s1Average); // ← add this
       flash(
