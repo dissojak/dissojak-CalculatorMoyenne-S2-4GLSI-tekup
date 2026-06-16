@@ -1,5 +1,7 @@
 # GLSI S2 Moyenne Calculator - Enhanced Version
 
+![S2Calc](./S2Calc.png)
+
 A powerful, modern semester 2 grade calculator with import/export capabilities, local persistence, and beautiful UI.
 
 ## 🚀 Features
